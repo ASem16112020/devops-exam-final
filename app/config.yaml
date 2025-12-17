@@ -1,0 +1,7 @@
+app_name: devops-lab-app
+version: 1.0.0
+database:
+  host: db-server
+  port: 3306
+  username: devops
+log_file: /var/log/app/app.log
